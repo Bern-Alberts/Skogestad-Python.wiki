@@ -143,7 +143,7 @@ In a moment or so the Chromium browser will launch
 
 Creating a new notebook will provide you with two environments to choose from, the "base" Anaconda environment and your custom environment "cbtenv".
 
-Running the MIMO example from the python-control [docs](https://python-control.readthedocs.io/en/0.8.0/generated/control.tf.html)
+Running the MIMO example from the python-control [docs](https://python-control.readthedocs.io/en/0.8.3/generated/control.tf.html)
 
 [[Images/mimo.PNG]]
 
