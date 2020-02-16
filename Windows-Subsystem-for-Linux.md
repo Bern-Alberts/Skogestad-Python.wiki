@@ -155,6 +155,14 @@ If the bash terminal does not initiate, ie the terminal stays blank when you run
 
 This is a temporary fix as it seems a solution has not yet been found, reversing this this procedure will apparently work if the issue occurs again.
 
+### 4.2 Chromium browser: "Warning: Command failed: xdg-open: no method available for opening"
+
+Run the following:
+* xdg-settings set default-web-browser w3m.desktop
+
+Additional info
+*(https://stackoverflow.com/questions/24683221/xdg-open-no-method-available-even-after-installing-xdg-utils/24942866#24942866?newreg=61cb869f6ebc4344a7b1211d4d8ee57a)
+
 ## 5. Resources
 
 * [Windows 10 Linux subsystem for Python developers](https://www.betteridiot.tech/blog/pop/betterblog/2018/9/windows-10-linux-subsystem-for-python-developers)
@@ -162,5 +170,3 @@ This is a temporary fix as it seems a solution has not yet been found, reversing
 * [Using WSL and MobaXterm to Create a Linux Dev Environment on Windows](https://nickjanetakis.com/blog/using-wsl-and-mobaxterm-to-create-a-linux-dev-environment-on-windows)
 
 * [Using Windows Subsystem for Linux for Data Science](https://medium.com/hugo-ferreiras-blog/using-windows-subsystem-for-linux-for-data-science-9a8e68d7610c)
-\ No newline at end of file
-
